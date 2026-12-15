@@ -96,3 +96,10 @@ domain sends an activation link to the inbox — click it once** and the flow is
 ```bash
 python3 -m http.server 8017
 ```
+
+
+---
+
+## Copyright
+
+Copyright © 2026 Flavio Giorgio Guarini. All rights reserved. No copying, distribution, modification or commercial use without prior written authorization. See [LICENSE](LICENSE).
